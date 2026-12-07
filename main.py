@@ -22,6 +22,8 @@ def check(text: str) -> None:
         raise ValueError("entry is only whitespace")
     if "Christmas Day call:" not in text:
         raise ValueError("entry must end with the Christmas Day call")
+    if "confidence" not in text or "range" not in text:
+        raise ValueError("call must state a range and a confidence")
 
 
 check(TEXT)
